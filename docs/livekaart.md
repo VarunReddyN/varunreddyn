@@ -3,7 +3,7 @@
 > **What:** the smartest way to buy South Asian groceries. Live deals from local stores, best-price carts, and an AI shopping assistant with voice, on web, iOS and Android.
 > **Why:** shoppers drive store to store to find who has an item and at what price. Stores have no easy way to publish deals. And an AI that guesses stock is worse than no AI.
 > **Proof:** assistant median latency 3.7 s → 1.5 s · repeat questions in 0.8 s at $0 · 60-query search gate on every deploy · 99.91% uptime across 2,177 probes · shipped solo in 7 weeks / 268 commits.
-> **Live:** [livekaart.com](https://livekaart.com) · Code: [livekaart](https://github.com/varunnemilidinne/livekaart)
+> **Live:** [livekaart.com](https://livekaart.com) · Code: [livekaart](https://github.com/varunnemilidinne/LiveKaart)
 
 ## The one rule
 

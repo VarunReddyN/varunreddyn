@@ -1,4 +1,4 @@
-<img src="./Pixel%20art%20developer%20studio%2C%20city%20skyline.png" width="100%" alt="Pixel-art developer studio overlooking a city skyline, with screens showing LiveKaart, CreAIve Labs, and CUDA experiments.">
+<img src="./Pixel%20art%20developer%20studio%2C%20city%20skyline.png" width="100%" alt="Pixel-art developer studio overlooking a city skyline, with screens showing LiveKaart, CreAIve Labs.">
 
 <h1 align="center">Varun Kumar Reddy Nemilidinne</h1>
 
@@ -20,7 +20,7 @@
 
 ---
 
-I've shipped two live products on my own: **LiveKaart**, the smartest way to buy South Asian groceries, and **CreAIve Labs**, an AI platform for local service businesses. I'm building a third, **HumanQA**, and learning CUDA C++ to see how data really moves between a CPU and a GPU.
+I've shipped two live products on my own: **LiveKaart**, the smartest way to buy South Asian groceries, and **CreAIve Labs**, an AI platform for local service businesses. I'm building a third, **HumanQA**, which tests what AI agents actually do.
 
 Most portfolios list what someone built. This one lists **questions I asked and what the measurements said**, and every project links to a full design write-up.
 
@@ -36,7 +36,6 @@ Most portfolios list what someone built. This one lists **questions I asked and 
 | Does prompt caching actually matter for research tasks? | Measured cost per research run before and after | **$2.41 → $1.16** per run |
 | Can tenant isolation be *proven*, not just promised? | CI checks every table on every release | **0 of 303** tables publicly readable, **0 of 256** leaking across tenants |
 | Which ad should a user see? | Simulated 13,500 impressions across ranking strategies | Bid × pCTR earned **+43% revenue per 1K** impressions, even as CTR fell 6.73% → 5.21% |
-| Why was my first CUDA timing wrong? | Warmed up the GPU, averaged 100 launches with CUDA events | First number was inflated **17×**. Real: **0.043 ms**, **294 GB/s** |
 
 ## 🧭 How I build
 
@@ -46,7 +45,7 @@ Four rules run through my work, at employers and in everything I've shipped on m
 | --- | --- |
 | **Nothing uncertain gets written.** | PASS / FAIL / UNKNOWN write gates at Index Systems · AI agents with no database write path at CreAIve Labs · schema-validated model output at Tekrubix · ledger committed before Kafka offsets |
 | **Cheapest correct path first.** | SQL answers at $0 in CreAIve Labs and LiveKaart · answers reused by catalog version in LiveKaart · tiered models and prompt caching in CreAIve Labs |
-| **Measure before believing.** | 60-query deploy gate in LiveKaart · 120-case eval gate in CreAIve Labs · 300+ query evaluation at Tekrubix · a 17× CUDA timing error caught and fixed |
+| **Measure before believing.** | 60-query deploy gate in LiveKaart · 120-case eval gate in CreAIve Labs · 300+ query evaluation at Tekrubix |
 | **Prove the failure case.** | A Kafka broker killed mid-run · tenant isolation proven in CI · a flaky gate traced to root cause · HumanQA tests what an agent *did*, not what it said |
 
 ## 📐 Design docs
@@ -62,7 +61,6 @@ Every project has a full write-up: the problem, the architecture, how it fails, 
 | [**Supply-chain pipelines and copilot** · Tekrubix](./docs/tekrubix-supply-chain.md) | Streaming data quality, and a copilot grounded in SQL with validated outputs |
 | [**AdRank**](./docs/adrank.md) | Why the most-clicked ad isn't the best ad to show |
 | [**HumanQA**](./docs/humanqa.md) | Testing what an AI agent actually did |
-| [**CUDA lab notebook**](./docs/cuda-lab-notebook.md) | How a 17× timing error was found, and the bandwidth math |
 
 ## 🚀 Products I've shipped
 
@@ -177,17 +175,6 @@ flowchart LR
 | [**AdRank**](https://github.com/varunnemilidinne/adrank) | Ad-ranking simulator showing why the "best click rate" ad isn't the best ad: bid × predicted CTR earned **43% more revenue per 1K impressions**. | [Read →](./docs/adrank.md) |
 | [**HumanQA**](https://humanqa.ai) | TypeScript SDK that tests what an AI agent *actually did*, not what it said. In the refund demo, deleting the customer record fails the test with exit code `1` and links the failure to the recorded action. | [Read →](./docs/humanqa.md) |
 | [**Weather SDK**](https://github.com/varunnemilidinne/weather-sdk) | A Python MCP server that answers US weather questions from the National Weather Service API. | |
-
-## 🔬 Lab notebook · GPU memory and CUDA C++
-
-Running small kernels on an **NVIDIA RTX 2070 Max-Q** to learn where execution time really goes.
-
-- [x] Vector addition on **1,048,576 floats**: fixed a **17×** timing error, measured **0.043 ms** per launch and **294 GB/s** effective bandwidth
-- [ ] Pinned host memory vs pageable transfers
-- [ ] Overlapping transfers and compute with CUDA streams
-- [ ] Tiled matrix multiplication vs cuBLAS
-
-📐 **[Read the lab notebook, with the bandwidth math →](./docs/cuda-lab-notebook.md)**
 
 ## 💼 Experience
 
