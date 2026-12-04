@@ -20,7 +20,7 @@
 
 ---
 
-I've shipped two live products on my own: **LiveKaart**, a grocery search and price-comparison app, and **CreAIve Labs**, an AI platform for local service businesses. I'm building a third, **HumanQA**, and learning CUDA C++ to see how data really moves between a CPU and a GPU.
+I've shipped two live products on my own: **LiveKaart**, the smartest way to buy South Asian groceries, and **CreAIve Labs**, an AI platform for local service businesses. I'm building a third, **HumanQA**, and learning CUDA C++ to see how data really moves between a CPU and a GPU.
 
 Most portfolios list what someone built. This one lists **questions I asked and what the measurements said**, and every project links to a full design write-up.
 
@@ -66,7 +66,7 @@ Every project has a full write-up: the problem, the architecture, how it fails, 
 
 ## 🚀 Products I've shipped
 
-### [LiveKaart](https://livekaart.com) · Grocery search and price comparison
+### [LiveKaart](https://livekaart.com) · Best-price grocery shopping
 
 A shopper asking *"Is toor dal in stock?"* needs the current catalog, not a model's guess. So the assistant asks the database first and only calls a model when the question actually needs one.
 
@@ -176,7 +176,7 @@ flowchart LR
 | [**Kafka payments benchmark**](https://github.com/VarunReddyN/kafka-payments-pipeline-benchmark) | Java pipeline with idempotent producers, Kafka Streams (RocksDB state), cache-aside enrichment, and a ledger committed *before* offsets. **56,638 tx/s**, p50 **92 ms** at a fixed 20K tx/s, all **24.4M** IBM TabFormer rows replayed, and a broker kill survived with zero lost or duplicate rows. | [Read →](./docs/kafka-payments-pipeline.md) |
 | [**AdRank**](https://github.com/VarunReddyN/adrank) | Ad-ranking simulator showing why the "best click rate" ad isn't the best ad: bid × predicted CTR earned **43% more revenue per 1K impressions**. | [Read →](./docs/adrank.md) |
 | [**HumanQA**](https://humanqa.ai) | TypeScript SDK that tests what an AI agent *actually did*, not what it said. In the refund demo, deleting the customer record fails the test with exit code `1` and links the failure to the recorded action. | [Read →](./docs/humanqa.md) |
-| [**Weather SDK**](https://github.com/VarunReddyN/weather-sdk) | A public Python SDK. | |
+| [**Weather SDK**](https://github.com/VarunReddyN/weather-sdk) | A Python MCP server that answers US weather questions from the National Weather Service API. | |
 
 ## 🔬 Lab notebook · GPU memory and CUDA C++
 
