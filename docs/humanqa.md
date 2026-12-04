@@ -3,7 +3,7 @@
 > **What:** a TypeScript framework that tests what an AI agent actually **did** (tool calls, database changes), not what it said, and returns a pass/fail exit code that CI can trust.
 > **Why:** AI agents now take real actions. A chat transcript that looks fine can hide a deleted customer record. Teams need a test that fails for the right reason and shows the evidence.
 > **Proof:** in the refund demo, a rogue agent that deletes the customer record fails with exit code `1`, and the failure links to the recorded action.
-> **Live:** [humanqa.ai](https://humanqa.ai) · Code: [humanqa](https://github.com/VarunReddyN/humanqa) · Site: [humanqa-website](https://github.com/VarunReddyN/humanqa-website)
+> **Live:** [humanqa.ai](https://humanqa.ai) · Code: [humanqa](https://github.com/varunnemilidinne/humanqa) · Site: [humanqa-website](https://github.com/varunnemilidinne/humanqa-website)
 
 ## The one rule
 

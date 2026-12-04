@@ -3,7 +3,7 @@
 > **What:** an end-to-end real-time payments pipeline (Kafka, Kafka Streams, Redis, PostgreSQL) and a reproducible benchmark of it.
 > **Why:** to find out with measurements, not opinions, how fast a correct payments pipeline can run on one machine, and whether it loses or duplicates money when parts die.
 > **Proof:** 56,638 tx/s sustained over 2M transactions · p50 92 ms at a steady 20K tx/s · all 24.4M IBM TabFormer rows replayed · broker killed mid-run, recovered in 8 s with 0 lost and 0 duplicate rows.
-> **Code:** [kafka-payments-pipeline-benchmark](https://github.com/VarunReddyN/kafka-payments-pipeline-benchmark)
+> **Code:** [kafka-payments-pipeline-benchmark](https://github.com/varunnemilidinne/kafka-payments-pipeline-benchmark)
 
 ## Architecture
 

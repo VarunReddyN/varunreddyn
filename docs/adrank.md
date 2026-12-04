@@ -3,7 +3,7 @@
 > **What:** a miniature ads platform built end to end: candidate retrieval, a calibrated click-prediction model, a second-price auction, exploration and A/B experiments, running on simulated traffic.
 > **Why:** to show, with numbers, why the ad most likely to be clicked is not the best ad to show, and how a real ads system balances clicks against revenue.
 > **Proof:** bid × pCTR earned **+43% revenue per 1K impressions** in a significant A/B test (z = −3.67, p = 0.0002) · CTR 3.07% → 6.91% over random serving · calibration error 0.033 → 0.004 after fixing training/serving skew.
-> **Code:** [adrank](https://github.com/VarunReddyN/adrank)
+> **Code:** [adrank](https://github.com/varunnemilidinne/adrank)
 
 ## Architecture
 

@@ -3,7 +3,7 @@
 > **What:** an AI platform for local service businesses. Each trade (groomer, landscaper, plumber, restaurant and more) gets its own dashboard, a website assistant and an AI phone agent.
 > **Why:** a small business can't hire an engineer to set up AI, and can't risk an AI that writes wrong data or leaks another customer's records.
 > **Proof:** 15 trade dashboards · 211 API routes · 121 backend tests · 120-case eval gate · 0 of 303 tables publicly readable · research cost $2.41 → $1.16 per run.
-> **Live:** [creaivelabs.com](https://creaivelabs.com) · [app.creaivelabs.com](https://app.creaivelabs.com) · Code: [creaive-labs](https://github.com/VarunReddyN/creaive-labs)
+> **Live:** [creaivelabs.com](https://creaivelabs.com) · [app.creaivelabs.com](https://app.creaivelabs.com) · Code: [creaive-labs](https://github.com/varunnemilidinne/creaive-labs)
 
 ## The one rule
 

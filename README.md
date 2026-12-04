@@ -173,10 +173,10 @@ flowchart LR
 
 | Project | What it proves | Design |
 | --- | --- | --- |
-| [**Kafka payments benchmark**](https://github.com/VarunReddyN/kafka-payments-pipeline-benchmark) | Java pipeline with idempotent producers, Kafka Streams (RocksDB state), cache-aside enrichment, and a ledger committed *before* offsets. **56,638 tx/s**, p50 **92 ms** at a fixed 20K tx/s, all **24.4M** IBM TabFormer rows replayed, and a broker kill survived with zero lost or duplicate rows. | [Read →](./docs/kafka-payments-pipeline.md) |
-| [**AdRank**](https://github.com/VarunReddyN/adrank) | Ad-ranking simulator showing why the "best click rate" ad isn't the best ad: bid × predicted CTR earned **43% more revenue per 1K impressions**. | [Read →](./docs/adrank.md) |
+| [**Kafka payments benchmark**](https://github.com/varunnemilidinne/kafka-payments-pipeline-benchmark) | Java pipeline with idempotent producers, Kafka Streams (RocksDB state), cache-aside enrichment, and a ledger committed *before* offsets. **56,638 tx/s**, p50 **92 ms** at a fixed 20K tx/s, all **24.4M** IBM TabFormer rows replayed, and a broker kill survived with zero lost or duplicate rows. | [Read →](./docs/kafka-payments-pipeline.md) |
+| [**AdRank**](https://github.com/varunnemilidinne/adrank) | Ad-ranking simulator showing why the "best click rate" ad isn't the best ad: bid × predicted CTR earned **43% more revenue per 1K impressions**. | [Read →](./docs/adrank.md) |
 | [**HumanQA**](https://humanqa.ai) | TypeScript SDK that tests what an AI agent *actually did*, not what it said. In the refund demo, deleting the customer record fails the test with exit code `1` and links the failure to the recorded action. | [Read →](./docs/humanqa.md) |
-| [**Weather SDK**](https://github.com/VarunReddyN/weather-sdk) | A Python MCP server that answers US weather questions from the National Weather Service API. | |
+| [**Weather SDK**](https://github.com/varunnemilidinne/weather-sdk) | A Python MCP server that answers US weather questions from the National Weather Service API. | |
 
 ## 🔬 Lab notebook · GPU memory and CUDA C++
 
